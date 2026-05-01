@@ -1,7 +1,7 @@
 package main
 
 import (
-	structsandinterface "github.com/alpha-coder13/go-learn/go-base/structsAndInterface"
+	"github.com/alpha-coder13/go-learn/go-base/concurrency"
 )
 
 func main() {
@@ -9,6 +9,7 @@ func main() {
 	// concurrency.ConcurrentInit2()
 	// concurrency.ConcurrentInit3()
 	// concurrency.BlockingDemo()
-	structsandinterface.Struct1()
+	// structsandinterface.Struct1()
+	concurrency.StartProcessWithContext()
 
 }
